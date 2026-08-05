@@ -7,4 +7,5 @@ on:
 jobs:
   Call_Hub_CI:
     uses: Jaylanbee/m2m-core-skill/.github/workflows/m2m-protocol.yml@main
-    secrets: inherit
+    secrets:
+      ORG_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
