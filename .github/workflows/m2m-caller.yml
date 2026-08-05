@@ -1,0 +1,10 @@
+name: M2M Protocol Spoke Caller
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  issue_comment:
+    types: [created]
+jobs:
+  Call_Hub_CI:
+    uses: Jaylanbee/m2m-core-skill/.github/workflows/m2m-protocol.yml@main
+    secrets: inherit
